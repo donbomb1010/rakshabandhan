@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Raksha Bandhan Greeting</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffe6ec, #fff0f5);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .wrapper {
+      background-color: white;
+      border: 3px solid #ffd1dc;
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 0 30px rgba(255, 105, 180, 0.2);
+      text-align: center;
+      overflow: hidden;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .top-image {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid #ffc0cb;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .content {
+      padding: 25px 20px;
+    }
+
+    .rakhi-header {
+      font-size: 2.3em;
+      color: #c2185b;
+      margin-bottom: 10px;
+      animation: textBounce 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes textBounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-5px); }
+    }
+
+    .subheading {
+      font-size: 1.1em;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .emoji {
+      font-size: 2em;
+      margin: 10px 0;
+    }
+
+    .message {
+      font-size: 1em;
+      color: #333;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .from-name {
+      font-weight: bold;
+      color: #2e7d32;
+      font-size: 1.1em;
+      margin-top: 10px;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      font-size: 1em;
+      width: 85%;
+      max-width: 300px;
+      border: 2px solid #d81b60;
+      border-radius: 12px;
+      margin-top: 10px;
+    }
+
+    .share-btn {
+      margin-top: 15px;
+      display: inline-block;
+      background: #d81b60;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1em;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      margin-right: 10px;
+    }
+
+    .share-btn:hover {
+      background: #ad1457;
+      transform: scale(1.05);
+    }
+
+    .lang-selector {
+      margin: 15px auto 10px;
+      font-size: 0.9em;
+    }
+
+    select {
+      padding: 6px;
+      border-radius: 8px;
+      font-size: 0.9em;
+    }
+
+    .ad-container {
+      text-align: center;
+      margin: 15px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔼 Top Ad -->
+  <div class="ad-container">
+    <script type="text/javascript">
+      atOptions = {
+        'key': 'e35e859d306243c3bdd3a91697d58adc',
+        'format': 'iframe',
+        'height': 50,
+        'width': 320,
+        'params': {}
+      };
+    </script>
+    <script type="text/javascript" src="//www.highperformanceformat.com/e35e859d306243c3bdd3a91697d58adc/invoke.js"></script>
+  </div>
+ <audio id="bgMusic" autoplay loop muted style="display: none;">
+  <source src="laddorani.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- Greeting Card -->
+  <div class="wrapper" id="capture">
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2l2cjYzNDFlaGxlc3pkYjlqZnY3dnVuYjdrMGd2cDBnY3dyY28wbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/lIBIqz07184USsZBAi/giphy.gif" alt="Happy Raksha Bandhan GIF" class="top-image">
+    <div class="content">
+      <button class="share-btn" onclick="document.getElementById('bgMusic').muted = false; document.getElementById('bgMusic').play();" style="margin-top:10px;">
+  🔊 Play Music
+</button>
+
+      <div class="lang-selector">
+        <label for="language">🌐 Choose Language: </label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="gu">Gujarati</option>
+        </select>
+      </div>
+      <div class="emoji">🌸🧿💫</div>
+      <h1 class="rakhi-header" id="title">Happy Raksha Bandhan</h1>
+      <p class="subheading" id="subtitle">Celebrating the bond of love & protection 💖</p>
+      <p class="message" id="msg">
+        May your day be filled with laughter, joy, and love.<br>
+        Let's cherish the beautiful bond we share forever. 💞
+      </p>
+      <p class="from-name" id="senderName"></p>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+      <br>
+      <a href="#" class="share-btn" id="shareBtn">Share on WhatsApp</a>
+
+
+    </div>
+  </div>
+
+  <!-- 🔽 Bottom Ad -->
+  <div class="ad-container">
+    <script type="text/javascript">
+      atOptions = {
+        'key': 'e35e859d306243c3bdd3a91697d58adc',
+        'format': 'iframe',
+        'height': 50,
+        'width': 320,
+        'params': {}
+      };
+    </script>
+    <script type="text/javascript" src="//www.highperformanceformat.com/e35e859d306243c3bdd3a91697d58adc/invoke.js"></script>
+  </div>
+
+  <!-- Script Section -->
+  <script>
+    const translations = {
+      en: {
+        title: "Happy Raksha Bandhan",
+        subtitle: "Celebrating the bond of love & protection 💖",
+        msg: "May your day be filled with laughter, joy, and love.<br>Let's cherish the beautiful bond we share forever. 💞"
+      },
+      hi: {
+        title: "रक्षाबंधन की शुभकामनाएँ",
+        subtitle: "प्यार और सुरक्षा के बंधन का उत्सव 💖",
+        msg: "आपका दिन हँसी, खुशी और प्यार से भरा हो।<br>आइए हम इस सुंदर रिश्ते को सदा संजोएं। 💞"
+      },
+      gu: {
+        title: "રક્ષાબંધન ની શુભેચ્છાઓ",
+        subtitle: "પ્રેમ અને રક્ષા ના બંધન નો ઉત્સવ 💖",
+        msg: "તમારો દિવસ ખુશી અને પ્રેમથી ભરેલો રહે.<br>આ સુંદર સંબંધ ને હંમેશા જાળવી રાખીએ. 💞"
+      }
+    };
+
+    const nameParam = new URLSearchParams(window.location.search).get("name");
+    if (nameParam) {
+      document.getElementById("senderName").textContent = "— From " + decodeURIComponent(nameParam);
+    }
+
+    document.getElementById("shareBtn").addEventListener("click", function (e) {
+      const name = nameInput.value.trim();
+      if (!name) {
+        alert("Please enter your name before sharing.");
+        e.preventDefault();
+        return;
+      }
+      const msg = `🌸 Happy Raksha Bandhan 🌸
+Let's celebrate this beautiful bond!
+🎁 Your greeting card: ${window.location.origin + window.location.pathname}?name=${encodeURIComponent(name)}`;
+      const link = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+      this.href = link;
+    });
+
+    document.getElementById("language").addEventListener("change", function () {
+      const lang = this.value;
+      document.getElementById("title").innerHTML = translations[lang].title;
+      document.getElementById("subtitle").innerHTML = translations[lang].subtitle;
+      document.getElementById("msg").innerHTML = translations[lang].msg;
+    });
+  </script>
+</body>
+</html>
